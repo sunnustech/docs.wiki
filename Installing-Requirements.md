@@ -19,23 +19,15 @@ In that case, simply click "Install".
 
 #### Method 1: using brew
 
-Install brew, following instructions on [brew.sh][brew].
+Install brew package manager, following instructions on [brew.sh][brew].
 
-Use `brew` to install `npm`
+Use `brew` to install `n` (`n` is a node version manager)
 ```
-brew install npm
+brew install n
 ```
-Update `npm` to the latest version
+Then use `n` to install node version 16:
 ```
-npm install -g npm
-```
-Install `n` with `npm`
-```
-npm install -g n
-```
-Install node version 16 with `n`.
-```
-sudo n 16 # (you will be prompted for your device passport)
+sudo n 16
 ```
 
 ## yarn
