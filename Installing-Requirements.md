@@ -33,3 +33,5 @@ This installs `npm` too. Use `npm` to install `yarn`:
 ```
 sudo npm i -g yarn
 ```
+
+[brew]: https://brew.sh/
