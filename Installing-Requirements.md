@@ -19,7 +19,7 @@ In that case, simply click "Install".
 
 #### Method 1: using brew
 
-Install brew package manager, following instructions on [brew.sh][brew].
+Install `brew` package manager, following instructions on [brew.sh][brew].
 
 Use `brew` to install `n` (`n` is a node version manager)
 ```
