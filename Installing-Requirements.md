@@ -36,12 +36,10 @@ sudo npm i -g yarn
 
 ## yarn
 
-[brew]: https://brew.sh/
-
 ### Mac
 
 Use `npm` to install `yarn`.
 
 ```
-npm install -g yarn
+npm i -g yarn
 ```
