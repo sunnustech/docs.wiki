@@ -11,6 +11,8 @@ Else, you might see this popup:
 
 ![git install prompt](images/git-auto.png)
 
+In that case, simply click "Install".
+
 ## node
 
 ### Mac
