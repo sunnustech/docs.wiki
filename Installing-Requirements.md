@@ -29,7 +29,19 @@ Then use `n` to install node version 16:
 ```
 sudo n 16
 ```
+This installs `npm` too. Use `npm` to install `yarn`:
+```
+sudo npm i -g yarn
+```
 
 ## yarn
 
 [brew]: https://brew.sh/
+
+### Mac
+
+Use `npm` to install `yarn`.
+
+```
+npm install -g yarn
+```
