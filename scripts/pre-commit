@@ -4,11 +4,13 @@
 # but with a logo at the top
 # echo "[[[images/logo.png]]](Home)\n-----" > _Sidebar.md
 
-echo "" > _Sidebar.md
+# echo "" > _Sidebar.md
 # echo "[Home](Home)\n" > _Sidebar.md
+echo "[[[images/logo.svg]]](Home)" > _Sidebar.md
 
 # cat Home.md | sed -r 's/^## ([A-Za-z]*)/### \1/g' >> _Sidebar.md
 cat Home.md \
+  | sed -r 's/^[A-Za-z].*//' \
   | sed -r 's/^[\*|-] (.*)/\1  /' \
   | sed -r 's/^#* (.*)/## \1/' \
   >> _Sidebar.md
