@@ -8,5 +8,9 @@ echo "" > _Sidebar.md
 # echo "[Home](Home)\n" > _Sidebar.md
 
 # cat Home.md | sed -r 's/^## ([A-Za-z]*)/### \1/g' >> _Sidebar.md
-cat Home.md >> _Sidebar.md
+cat Home.md \
+  | sed -r 's/^[\*|-] (.*)/\1  /' \
+  | sed -r 's/^#* (.*)/## \1/' \
+  >> _Sidebar.md
+# cat Home.md >> _Sidebar.md
 git add _Sidebar.md
