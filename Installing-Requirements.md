@@ -13,7 +13,9 @@ Else, you might see this popup:
 
 In that case, simply click "Install".
 
-## node 16, npm, and yarn 1
+## node, npm, and yarn
+
+Specifically node **v16** and yarn **v1**.
 
 ### Mac
 
