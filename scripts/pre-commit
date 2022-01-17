@@ -4,7 +4,9 @@
 # but with a logo at the top
 # echo "[[[images/logo.png]]](Home)\n-----" > _Sidebar.md
 
-# echo "" > _Sidebar.md
-echo "[Home](Home)" > _Sidebar.md
-cat Home.md | sed -r 's/^## ([A-Za-z]*)/\1\n-----/g' >> _Sidebar.md
+echo "" > _Sidebar.md
+# echo "[Home](Home)\n" > _Sidebar.md
+
+# cat Home.md | sed -r 's/^## ([A-Za-z]*)/### \1/g' >> _Sidebar.md
+cat Home.md >> _Sidebar.md
 git add _Sidebar.md
