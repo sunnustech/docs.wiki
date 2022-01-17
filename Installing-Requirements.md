@@ -13,11 +13,9 @@ Else, you might see this popup:
 
 In that case, simply click "Install".
 
-## node
+## node 16, npm, and yarn 1
 
 ### Mac
-
-#### Method 1: using brew
 
 Install `brew` package manager, following instructions on [brew.sh][brew].
 
@@ -32,14 +30,4 @@ sudo n 16
 This installs `npm` too. Use `npm` to install `yarn`:
 ```
 sudo npm i -g yarn
-```
-
-## yarn
-
-### Mac
-
-Use `npm` to install `yarn`.
-
-```
-npm i -g yarn
 ```
