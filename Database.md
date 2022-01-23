@@ -1,8 +1,11 @@
 ## Schema
 
+* [Participants](#participants)
 * [TSS](#tss)
 * [SOAR](#soar)
 * [Stage & Fringe](#stage--fringe)
+
+### Participants
 
 ```js
 const participants = [
@@ -97,4 +100,3 @@ const db = {
 ### SOAR
 
 ### Stage & Fringe
-asdlaksjdf
