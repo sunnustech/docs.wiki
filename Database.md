@@ -8,23 +8,34 @@
 ### Participants
 
 ```js
+
 const participants = [
   {
     group_title: 'Alpha Warriors',
     group_id: '5gxu15',
-    member_emails: [
-      'khang@gmail.com',
-      'kevin@gmail.com',
-      'hexiang@gmail.com',
-      'nevin@gmail.com',
+    members: [
+      {
+        email: 'khang@gmail.com',
+        phone: '12345678',
+      },
+      {
+        email: 'kevin@gmail.com',
+        phone: '87654321',
+      },
+      {
+        email: 'hexiang@gmail.com',
+        phone: '98765432',
+      },
+      {
+        email: 'nevin@gmail.com',
+        phone: '23456789',
+      },
     ],
-    member_hp: ['12345678', '87654321', '98765432', '23456789'],
   },
   {
     group_title: 'Charlie Tigers',
     group_id: '9sqhwj',
-    member_emails: ['...'],
-    member_hp: ['...'],
+    members: [{}]
   },
 ]
 
