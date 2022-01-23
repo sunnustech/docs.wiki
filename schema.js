@@ -1,7 +1,7 @@
 const participants = [
   {
     group_title: 'Alpha Warriors',
-    group_id: 'laskdjlaksdfjlaksjdf',
+    group_id: '5gxu15',
     member_emails: [
       'khang@gmail.com',
       'kevin@gmail.com',
@@ -12,7 +12,7 @@ const participants = [
   },
   {
     group_title: 'Charlie Tigers',
-    group_id: 'lkadsfjlaksdjflkadjf',
+    group_id: '9sqhwj',
     member_emails: ['...'],
     member_hp: ['...'],
   },
