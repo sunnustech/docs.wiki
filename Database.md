@@ -44,8 +44,12 @@ const participants = [
 ### TSS
 
 ```js
+
 const TSS = {
-  first_32: [['Alpha Warriors', 'Charlie Tigers']],
+  first_32: [
+    ['Alpha Warriors', 'Charlie Tigers'],
+    ['Bravo Eagles', 'Champions'],
+  ],
   schedule: [
     {
       title: 'Dodgeball Semi-finals',
@@ -59,11 +63,13 @@ const TSS = {
     },
   ],
 }
+
 ```
 
 ### SOAR
 
 ```js
+
 const SOAR = {
   rotation_matrix: {
     physical: [

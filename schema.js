@@ -24,12 +24,15 @@ const participants = [
   {
     group_title: 'Charlie Tigers',
     group_id: '9sqhwj',
-    members: [{}]
+    members: [{}],
   },
 ]
 
 const TSS = {
-  first_32: [['Alpha Warriors', 'Charlie Tigers']],
+  first_32: [
+    ['Alpha Warriors', 'Charlie Tigers'],
+    ['Bravo Eagles', 'Champions'],
+  ],
   schedule: [
     {
       title: 'Dodgeball Semi-finals',
