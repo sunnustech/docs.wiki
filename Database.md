@@ -2,7 +2,7 @@
 
 * [TSS](#tss)
 * [SOAR](#soar)
-* [Stage & Fringe](#stage-&-fringe)
+* [Stage & Fringe](#stage--fringe)
 
 ### TSS
 ### TSS
