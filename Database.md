@@ -1,4 +1,6 @@
-```js
+Schema
+
+```typescript
 const db = {
   participants: [
     {
@@ -6,15 +8,17 @@ const db = {
       group_id: 'laskdjlaksdfjlaksjdf',
       member_emails: [
         'khang@gmail.com',
-        'klang@gmail.com',
-        'kkang@gmail.com',
-        'k.ang@gmail.com',
+        'kevin@gmail.com',
+        'hexiang@gmail.com',
+        'nevin@gmail.com',
       ],
-      member_hp: ['0092384', '0092384', '0092384', '0092384'],
+      member_hp: ['12345678', '87654321', '98765432', '23456789'],
     },
     {
       group_title: 'Charlie Tigers',
       group_id: 'lkadsfjlaksdjflkadjf',
+      member_emails: [...],
+      member_hp: [...],
     },
   ],
   TSS: {
