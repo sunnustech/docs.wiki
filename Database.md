@@ -7,6 +7,8 @@
 
 ### Participants
 
+<details>
+<summary>database structure</summary>
 ```js
 
 const participants = [
@@ -40,6 +42,7 @@ const participants = [
 ]
 
 ```
+</details>
 
 ### TSS
 
