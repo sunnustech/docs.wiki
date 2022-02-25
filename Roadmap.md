@@ -6,29 +6,29 @@
   - Expo/local errors
   - Firebase errors
 - Splash screen (1s on first launch)
-- firebase: Get user info on log in, and save it to cache
+- __firebase:__ Get user info on log in, and save it to cache
 - Emergency button (send team name + location to admin, optional call button)
 - Database snapshot tool
 
 # SOAR
 
 - Timer
-  - firebase: send timestamp
-  - react: add a context for local time-keeping
-  - firebase: if react context somehow has no time, pull start time from firebase and calculate time difference with SGP time from internet.
+  - __firebase:__ send timestamp
+  - __react:__ add a context for local time-keeping
+  - __firebase:__ if react context somehow has no time, pull start time from firebase and calculate time difference with SGP time from internet.
 - QR event handlers
-  - firebase: send timestamp with event type (one of "start", "pause", "resume", or "stop")
-  - react: update local context
+  - __firebase:__ send timestamp with event type (one of "start", "pause", "resume", or "stop")
+  - __react:__ update local context
 - QR code generator (unique to team, for Facilitators to scan and give points)
 
 # TSS
 
 - Schedule screen
-  - firebase: append user-specific events
-  - firebase: live-update event day resuls
+  - __firebase:__ append user-specific events
+  - __firebase:__ live-update event day resuls
 - Knockout table screen
-  - css: display the tree itself
-  - css: animate celebration and progression
+  - __css:__ display the tree itself
+  - __css:__ animate celebration and progression
 
 # Stage
 
