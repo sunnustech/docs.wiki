@@ -5,6 +5,7 @@ Welcome to the sunNUS Developer Guide!
 - [Shared Doc][google-doc]
 - [Khang's Miro][miro-khang]
 - [Hong Sheng's Miro][miro-hs]
+- [Bullet Points][workflowy]
 
 ### Documentation
 
@@ -19,3 +20,4 @@ Welcome to the sunNUS Developer Guide!
 [miro-khang]: https://miro.com/app/board/uXjVOJsmt2w=/?invite_link_id=120259886927
 [miro-hs]: https://miro.com/app/board/uXjVOUEifwM=/?invite_link_id=603158191102
 [google-doc]: https://docs.google.com/document/d/1X2fVDJ_iAGK_y_AlilRtBR_tefOALPELLzEXPW2-WjE/edit?usp=sharing
+[workflowy]: https://workflowy.com/s/sunnus/igQMp8YU4ztfbPAa
