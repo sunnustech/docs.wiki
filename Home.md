@@ -1,7 +1,9 @@
 Welcome to the sunNUS Developer Guide!
 
 ### 2022 Links
-[Khang's Miro Board][miro-khang]
+[Khang's Miro][miro-khang]
+[Hong Sheng's Miro][miro-hs]
+[Shared Doc][google-doc]
 
 ### Documentation
 
@@ -14,3 +16,5 @@ Welcome to the sunNUS Developer Guide!
 - [Admin](Admin)
 
 [miro-khang]: https://miro.com/app/board/uXjVOJsmt2w=/?invite_link_id=120259886927
+[miro-hs]: https://miro.com/app/board/uXjVOUEifwM=/?invite_link_id=603158191102
+[google-doc]: https://docs.google.com/document/d/1X2fVDJ_iAGK_y_AlilRtBR_tefOALPELLzEXPW2-WjE/edit?usp=sharing

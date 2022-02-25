@@ -7,8 +7,23 @@
 
 ### Participants
 
-<details>
-<summary>database structure</summary>
+To be taken at NUSync registration.
+Registration is going to be done by one person per SOAR/TSS team.
+
+Information required from participant:
+
+- team name
+- member emails and phone numbers
+
+Information required from PD cell:
+
+- group id (randomly generated)
+
+Total information required:
+
+example submission:
+
+
 ```js
 
 const participants = [
@@ -42,7 +57,6 @@ const participants = [
 ]
 
 ```
-</details>
 
 ### TSS
 
