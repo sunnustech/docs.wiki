@@ -40,6 +40,6 @@
 OCOMM's control panel
 
 - Broadcast notifications
-- SOAR: give points to team
-- TSS: add/edit match results
+- __SOAR:__ give points to team
+- __TSS:__ add/edit match results
 - Admin User's Guide
