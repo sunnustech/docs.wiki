@@ -37,8 +37,6 @@
 
 # Admin console
 
-OCOMM's control panel
-
 - Broadcast notifications
 - __SOAR:__ give points to team
 - __TSS:__ add/edit match results
