@@ -3,8 +3,8 @@
 - Improve failed password response
 - Recover (not reset) password via email
 - Error pages
-  - Expo/local errors
-  - Firebase errors
+  - expo/local errors
+  - firebase errors
 - Splash screen (1s on first launch)
 - __firebase:__ Get user info on log in, and save it to cache
 - Emergency button (send team name + location to admin, optional call button)
