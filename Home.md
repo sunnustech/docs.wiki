@@ -2,15 +2,17 @@ Welcome to the sunNUS Developer Guide!
 
 ### 2022 Links
 
-- [Roadmap](Roadmap)
-- [Shared Doc][google-doc]
-- [Khang's Miro][miro-khang]
-- [User Registration Sheet][user-registration]
-- [Hong Sheng's Miro][miro-hs]
+- [Shared Google Doc][google-doc]: text-based discussions
+- [User Registration Sheet][user-registration]: registration details → app account
+- [App Mockup][figma-board]: screenshots
+- [App Flow][figma-jam]: flowchart
+- [Khang's Miro][miro-khang]: for quick visual discussions
+- [Hong Sheng's Miro][miro-hs]: supremo leader-san
 - [Bullet Points][workflowy]
 
 ### Documentation
 
+- [Roadmap](Roadmap)
 - [First Time Setup](First-Time-Setup)
 - [Installing Requirements](Installing-Requirements)
 - [Database](Database)
@@ -24,3 +26,5 @@ Welcome to the sunNUS Developer Guide!
 [google-doc]: https://docs.google.com/document/d/1X2fVDJ_iAGK_y_AlilRtBR_tefOALPELLzEXPW2-WjE/edit?usp=sharing
 [workflowy]: https://workflowy.com/s/sunnus/igQMp8YU4ztfbPAa
 [user-registration]: https://docs.google.com/spreadsheets/d/1e0zkoT6qQA8gBkd8QvvVuGR332QLotJ94dPJmIo-4BI/edit?usp=sharing
+[figma-board]: https://www.figma.com/file/QU5jR4IzMlJToDmBRY5Hmb/SunNUS-App-2022?node-id=0%3A1
+[figma-jam]: https://www.figma.com/file/FRc1E21cyZW53GFApsBnwz/SunNUS-UX?node-id=0%3A1
