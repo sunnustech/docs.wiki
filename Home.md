@@ -2,13 +2,13 @@ Welcome to the sunNUS Developer Guide!
 
 ### 2022 Links
 
-- [Shared Google Doc][google-doc]: text-based discussions
-- [User Registration Sheet][user-registration]: registration details → app account
-- [App Mockup][figma-board]: screenshots
-- [App Flow][figma-jam]: flowchart
-- [Khang's Miro][miro-khang]: for quick visual discussions
-- [Hong Sheng's Miro][miro-hs]: supremo leader-san
-- [Bullet Points][workflowy]
+- 📘 [Shared Google Doc][google-doc]: text-based discussions
+- 📥 [User Registration Sheet][user-registration]: registration details → app account
+- 📸 [App Mockup][figma-board]: screenshots
+- 🔄 [App Flow][figma-jam]: flowchart
+- 📒 [Khang's Miro][miro-khang]: for quick visual discussions
+- 📙 [Hong Sheng's Miro][miro-hs]: supremo leader-san
+- 🖋 [Bullet Points][workflowy]
 
 ### Documentation
 
