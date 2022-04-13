@@ -11,10 +11,16 @@ Welcome to the sunNUS Developer Guide!
 - 📙 [Hong Sheng's Miro][miro-hs]: supremo leader-san
 - 🖋 [Bullet Points][workflowy]
 
-### Today
+### Tech's assistance to TSS
+- live-updating scoreboard
+- an interface for facilitators to key in data
+- notify participant 20min before the start of their event (time, venue, event name)
+
+### Discussions
 - [ ] How will match fixtures be assigned? (add come columns to google sheets)
 - [ ] Who makes it to the second round
 - [ ] How many points for W/D/L
+
 
 ### Documentation
 
